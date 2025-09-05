@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\lng-api.props" />
+</Project>
